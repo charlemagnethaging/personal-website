@@ -39,7 +39,7 @@
     "href": "about.html",
     "title": "Charlie Kopp",
     "section": "",
-    "text": "Hello! My name’s Charlie Kopp. I am a proud nerd with a passion for mental health advocacy and highlighting the unique connections that bring humans together in mind and spirit.\nI am currently studying Statistics and Data Science at UCLA, but what makes me special is my personal journey through sobriety and recovery, and experience with interpersonal communication and leadership.\nI have battled through addiction and mental health crises, granting me a newfound appreciation for life after becoming sober at 19. Throughout my life I have witnessed the prevalence of technology used to drive outrage, encourage isolation, and destroy community. However, I firmly believe there exists another path where data and technology can be used to better humanity and bring us together.\nUsing kindness, transparency and dedication I believe we can make this planet a place where everyone can live with dignity, comfort and joy."
+    "text": "Hello! My name’s Charlie Kopp. I’m a nerd with a passion for human-centered research using interpretable statistics and machine learning. Specific areas of interest for me include mental health, education, adolescent psychology, and renewable energy.\nI am a UCLA ’26 alum with a B.S. in Statistics and Data Science, and a minor in Digital Humanitites. I have also worked as a youth volleyball coach since 2022.\nI have battled through addiction and mental health crisis, granting me a newfound appreciation for life after getting sober at 19. Growing up, I have witnessed the prevalence of technology used to drive outrage, encourage isolation, and destroy community. I firmly believe there exists another path where data and technology can be used to better humanity and bring us together.\nUsing kindness, transparency and dedication I believe we can make this planet a place where everyone can live with dignity, comfort and joy."
   },
   {
     "objectID": "about.html#education",
@@ -60,7 +60,7 @@
     "href": "about.html#skills",
     "title": "Charlie Kopp",
     "section": "Skills",
-    "text": "Skills\n\nProgramming: R, Python, SQL, LaTeX, C++, Java, GitHub, Git, CLI tools\nData: Cleaning & Formatting, Natural Language Processing, Data Scraping, Visualizations, Interpretable Machine Learning, Pattern Recognition, Explanatory Model Analysis: Mixed Effects Models, ARIMA, Prophet, CTMC\nSoftware: Windows & MacOS, RStudio, Positron, VSCode, Notion, Obsidian, Tableau, Adobe Photoshop, Discord"
+    "text": "Skills\n\nProgramming: R, Python, SQL, Quarto, LaTeX, C++, Java, GitHub, Git, CLI tools\nData: Cleaning & Formatting, Natural Language Processing, Data Scraping, Visualizations, Database Engineering and Management\nModeling and Machine Learning: Interpretable Machine Learning (Variable Importance, Cetus Paribum Plots, ICE plots), Optimization, Pattern Recognition, Explanatory Model Analysis (Mixed Effects Models, ARIMA, Prophet, CTMC)\nSoftware: Windows & MacOS, RStudio, Positron, VSCode, Notion, Obsidian, Tableau, Adobe Photoshop, Discord"
   },
   {
     "objectID": "about.html#projects",
