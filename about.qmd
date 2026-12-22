@@ -22,11 +22,9 @@ about:
 
 Hello! My name's Charlie Kopp. I'm a nerd with a passion for human-centered research using interpretable statistics and machine learning. Specific areas of interest for me include mental health, education, adolescent psychology, and renewable energy.
 
-I am a UCLA '26 alum with a B.S. in Statistics and Data Science, and a minor in Digital Humanitites. I have also worked as a youth volleyball coach since 2022.
+I am a UCLA '26 alum with a B.S. in Statistics and Data Science, and a minor in Digital Humanitites. I have also been coaching youth volleyball since 2022.
 
-I have battled through addiction and mental health crisis, granting me a newfound appreciation for life  after getting sober at 19. Growing up, I have witnessed the prevalence of technology used to drive outrage, encourage isolation, and destroy community. I firmly believe there exists another path where data and technology can be used to better humanity and bring us together. 
-
-Using kindness, transparency and dedication I believe we can make this planet a place where everyone can live with dignity, comfort and joy.
+I strongly believe data and technology should be used to better humanity and bring us together rather than isolate and drive us apart. 
 
 ## Education
 
@@ -43,6 +41,10 @@ A.S.-T in Mathematics | Sept 2022 - June 2024
 **Data Science Intern** | *Honeit Software* | Feb 2026 – present
 
 > Refined and fit supervised prediction model for talent acquisition usage. Tasks include optimizing data workflow from server to local modeling environment, feature selection, model fitting and parameter interpretation.
+
+**AI Innovations Intern** | *Breakthrough Research* | Jun 2026 - Oct 2026
+
+> Conducting research on novel ”digital twin” respondent simulation techniques with LLMs, ensuring statistical validity and reproducibility. Managing data backend and interpretation for survey panel image and ad-testing techniques.
 
 **Research Assistant** | April 2025 – April 2026
 
